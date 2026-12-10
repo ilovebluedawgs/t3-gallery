@@ -1,4 +1,5 @@
 allowBuilds:
+  bufferutil: true
   esbuild: true
   msgpackr-extract: true
   unrs-resolver: true

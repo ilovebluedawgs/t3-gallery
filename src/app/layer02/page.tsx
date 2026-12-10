@@ -5,6 +5,9 @@ export default function Layer2Page() {
         (Second page yaaaas)
 
         <Link href="/">click</Link>
+    
+    <Link href="/" className="btn btn-info">Home🏠</Link>
+
     </main>
   );
 }
